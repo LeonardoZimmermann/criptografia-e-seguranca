@@ -1,0 +1,14 @@
+CONTRATO DE CONFIDENCIALIDADE
+==============================
+Partes envolvidas:
+  - Parte A: Leonardo Bora
+  - Parte B: Evellyn
+
+Cláusula 1: As partes concordam em manter sigilo absoluto
+sobre as informações trocadas neste sistema.
+
+Cláusula 2: A integridade deste documento é garantida
+pelo hash SHA-256 gerado no momento da assinatura.
+
+Data: 11/06/2025
+Assinado digitalmente via RSA.

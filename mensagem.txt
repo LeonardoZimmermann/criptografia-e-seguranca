@@ -1,0 +1,16 @@
+Mensagem Confidencial
+=====================
+De: Leonardo
+Para: Evellyn
+
+Este documento foi criado para demonstração do sistema de criptografia.
+
+Conteúdo sensível:
+- Senha do servidor: SuP3rS3cr3t@2025
+- Chave de acesso: XK-4829-ALPHA
+
+Este arquivo será cifrado com AES-256 e autenticado com SHA-256.
+Qualquer alteração no conteúdo invalidará o hash.
+
+Atenciosamente,
+Alice
